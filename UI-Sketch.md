@@ -1,5 +1,8 @@
 # Implementation
 We plan on having multiple webpages for our project. Our plan for implementation for each webpage is as follows...
+
+***
+
 ![High_Level_Sketch-1](https://user-images.githubusercontent.com/67550894/190881120-c8cde373-ddf0-4c88-9170-896a7baa4fbd.jpg)
 
 ***

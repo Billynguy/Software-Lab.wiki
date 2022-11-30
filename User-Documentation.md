@@ -1,5 +1,6 @@
 **A. Sign In / Sign up Page**
 
+![SignInSignUpPage](https://user-images.githubusercontent.com/70409467/204919046-e38c4613-0e8f-4d85-aa9d-1c48602b11ee.png)
 
 Sign in if you’re an existing user.
 
@@ -11,15 +12,19 @@ Sign up if you’re a new user.
 
 **B. Homepage**
 
+![HomepageBlank](https://user-images.githubusercontent.com/70409467/204919625-bd5f8041-8fee-4568-aa37-2b2ded08edd6.png)
+
 
 You will land on this page immediately after signing in or after clicking the `Home` button in the navigation bar if you are already signed in.
 Initially, you will have zero projects, as shown above, but this page will update to reflect projects that you have created or been added to.
 
+![Homepage3Projects](https://user-images.githubusercontent.com/70409467/204919707-14e768f2-9502-4061-8f10-0b5b773eae0f.png)
 
 Once you are added to and/or create a project, your homepage will update to reflect the particular project and its ID, as shown above. You can click on a project to go to that project’s page.
 
 **C. Create Project Page**
 
+![CreateProjectPage](https://user-images.githubusercontent.com/70409467/204920095-4983541c-7728-4df1-8dac-1b5f52ca0066.png)
 
 Clicking `Create Project` in the navigation bar will bring you to this page.
 Enter values for the following fields:
@@ -32,6 +37,7 @@ Enter values for the following fields:
 
 **D. Project Page**
 
+![ProjectInfoPage](https://user-images.githubusercontent.com/70409467/204920137-f7354daa-544d-43ff-b4c0-be9e1147bbce.png)
 
 Clicking into a specific project from the homepage will bring you to the project’s information page.
 The page will display:
@@ -46,6 +52,7 @@ The page will display:
 
 **E. Resource Management Page**
 
+![ResourceManagementPage](https://user-images.githubusercontent.com/70409467/204920169-41c89a82-c434-4842-aada-78000204e728.png)
 
 You can access the Resource Management Page by clicking on the `Resource Page` page from a particular project information page to check in/out more hardware resources for that particular project. 
 
